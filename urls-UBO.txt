@@ -1083,6 +1083,7 @@
 ||partmone.space^$all
 ||partmune.info^$all
 ||parts-m.com.ua^$all
+||pasifa.click^$all
 ||patioplayset.com^$all
 ||pau-platon.com^$all
 ||pay-box.com.ua^$all
