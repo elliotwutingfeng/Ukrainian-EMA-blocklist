@@ -1829,6 +1829,7 @@
 ||www.coffeeland.biz.ua^$all
 ||www.coffeerabota.online^$all
 ||www.corpi-gos.top^$all
+||www.cossmik.com.ua^$all
 ||www.coverx.store^$all
 ||www.crvearn.com^$all
 ||www.currency-ukraine.com^$all
