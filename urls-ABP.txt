@@ -1751,6 +1751,7 @@
 ||viplaty.online^
 ||vippaidsforum.shop^
 ||vippaidsgroup.shop^
+||virello.com.ua^
 ||visasend.tech^
 ||visastandard.tech^
 ||visiters.net^
