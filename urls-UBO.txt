@@ -964,6 +964,7 @@
 ||omegapro.world^$all
 ||ominir.gq^$all
 ||omp-gos.top^$all
+||one-x.com.ua^$all
 ||oneaccs.store^$all
 ||onfey.ru^$all
 ||onlin24-ukrsibbanck.uks6.site^$all
