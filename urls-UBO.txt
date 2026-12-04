@@ -683,6 +683,7 @@
 ||link-traidcompany.com^$all
 ||linkin.bio^$all
 ||linktr.ee^$all
+||lite-store.com.ua^$all
 ||litebox-ukr.com^$all
 ||lkonlinepersonal.za.com^$all
 ||loanalfa.tech^$all
@@ -1434,6 +1435,7 @@
 ||regadwerts.ru^$all
 ||rewison.ga^$all
 ||rezina-diski.com.ua^$all
+||rezinadiski.com.ua^$all
 ||rfterua.space^$all
 ||rikter-lor.ru^$all
 ||ringo-bet.net^$all
