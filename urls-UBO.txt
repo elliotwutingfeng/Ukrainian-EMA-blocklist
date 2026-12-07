@@ -1085,6 +1085,7 @@
 ||partmone.space^$all
 ||partmune.info^$all
 ||parts-m.com.ua^$all
+||pasifa-shop.com.ua^$all
 ||pasifa.click^$all
 ||patioplayset.com^$all
 ||pau-platon.com^$all
@@ -1375,6 +1376,7 @@
 ||pupulka.top^$all
 ||pyaformob.info^$all
 ||qab6u.shop^$all
+||qigain.com^$all
 ||qs-dopomoga.me^$all
 ||quanta.com.ua^$all
 ||quick-collecktion.ru^$all
