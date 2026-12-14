@@ -1591,6 +1591,7 @@
 ||techroom.com.ua^
 ||teh24.com.ua^
 ||tehniksplus.com.ua^
+||tehno-kot.com^
 ||tehnotop.net.ua^
 ||telestore.website^
 ||ter.jakubowskj5000govua.shop^
