@@ -744,6 +744,7 @@
 ||mega-surveys.top^$all
 ||megacourses.ru^$all
 ||megapopolnyan.biz.ua^$all
+||megasvit.shop^$all
 ||melltellvyplata-pomoga.xyz^$all
 ||mesleotelm.ru^$all
 ||microprices.shop^$all
