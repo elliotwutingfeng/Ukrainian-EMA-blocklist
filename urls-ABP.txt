@@ -314,6 +314,7 @@
 ||delivvery-uaa.shop^
 ||delliveryy.olxtne.workers.dev^
 ||denghellpingua.up.railway.app^
+||derbi.com.ua^
 ||designp.org^
 ||detskiykvartal.uk^
 ||deye-power.space^
@@ -722,6 +723,7 @@
 ||m39793.cn^
 ||mac-soft.com.ua^
 ||macombrotary.com^
+||maestro-shop.com.ua^
 ||magicbem.com^
 ||mailse.top^
 ||main-wallet.com^
