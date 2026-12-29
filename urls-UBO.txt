@@ -1556,6 +1556,7 @@
 ||stimeler.ga^$all
 ||stop-sopa.appspot.com^$all
 ||store-appleua.com^$all
+||store-hab.com.ua^$all
 ||store-ua-goodstore.wixsite.com^$all
 ||store-yooourapple.shop^$all
 ||storeeu.site^$all
