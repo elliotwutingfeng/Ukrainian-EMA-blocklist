@@ -1359,6 +1359,7 @@ prom.ua.rybachok.online
 prom.ua.snasty.shop
 promo-list.com
 prostosite.com.ua
+puls-moto.com
 puls-moto.com.ua
 pumb-24.su
 pumb-monitoring.info
